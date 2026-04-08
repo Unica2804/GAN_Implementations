@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.vscode/
+checkpoints/
+data/
+generated_images/
